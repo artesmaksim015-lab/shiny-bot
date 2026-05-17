@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сайни Тамагочи</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body class="theme-dark">
+
+    <div class="app-container">
+        <div class="theme-selector">
+            <span class="theme-btn btn-dark" onclick="changeTheme('theme-dark')"></span>
+            <span class="theme-btn btn-blue" onclick="changeTheme('theme-blue')"></span>
+            <span class="theme-btn btn-purple" onclick="changeTheme('theme-purple')"></span>
+        </div>
+
+        <div class="character-box">
+            
+            <div class="fire-spirit-container">
+                <div class="fire-flames-advanced">
+                    <div class="flame-layer layer-back"></div>
+                    <div class="flame-layer layer-mid-1"></div>
+                    <div class="flame-layer layer-mid-2"></div>
+                    <div class="flame-layer layer-front"></div>
+                    <div class="flame-layer layer-top-tip"></div>
+                </div>
+
+                <div class="fire-core">
+                    <div class="ghost-face">
+                        <div class="eyebrows">
+                            <div class="eyebrow left"></div>
+                            <div class="eyebrow right"></div>
+                        </div>
+                        <div class="eyes">
+                            <div class="eye left">
+                                <div class="eyelid"></div>
+                                <div class="pupil"></div>
+                            </div>
+                            <div class="eye right">
+                                <div class="eyelid"></div>
+                                <div class="pupil"></div>
+                            </div>
+                        </div>
+                        <div class="blush left"></div>
+                        <div class="blush right"></div>
+                        <div class="smile">
+                            <div class="teeth"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h1 class="character-name">Сайни</h1>
+            <p class="character-status">Стадия: Младенец</p>
+        </div>
+    </div>
+
+    <script>
+        function changeTheme(themeName) {
+            document.body.className = '';
+            document.body.classList.add(themeName);
+        }
+
+        const tg = window.Telegram.WebApp;
+        tg.ready();
+        tg.expand();
+    </script>
+</body>
+</html>
